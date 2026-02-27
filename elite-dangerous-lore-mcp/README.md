@@ -1,8 +1,8 @@
 # Elite Dangerous Lore MCP Server
 
-MCP сервер для поиска информации по вселенной Elite Dangerous из локальной документации и Elite Dangerous Wiki.
+MCP server for searching information about the Elite Dangerous universe from local documentation and Elite Dangerous Wiki.
 
-## Установка
+## Installation
 
 ```bash
 cd elite-dangerous-lore-mcp
@@ -10,21 +10,21 @@ npm install
 npm run build
 ```
 
-## Доступные инструменты
+## Available Tools
 
-| Инструмент | Описание | Параметры |
-|------------|----------|-----------|
-| `search_events` | Поиск событий по названию, ключевому слову, фракции или системе | `query`, `limit` |
-| `search_characters` | Поиск персонажей | `query`, `limit` |
-| `search_factions` | Поиск фракций (Federation, Empire и т.д.) | `query`, `limit` |
-| `search_by_date` | Поиск событий по году или диапазону лет | `year`, `endYear` |
-| `get_timeline` | Получить timeline событий за век или весь | `century` |
-| `wiki_search` | Поиск на Elite Dangerous Wiki | `query`, `createIfNotFound` |
-| `create_lore_entry` | Создать новую запись .md | `title`, `content` |
+| Tool | Description | Parameters |
+|------|-------------|------------|
+| `search_events` | Search events by name, keyword, faction or system | `query`, `limit` |
+| `search_characters` | Search characters | `query`, `limit` |
+| `search_factions` | Search factions (Federation, Empire, etc.) | `query`, `limit` |
+| `search_by_date` | Search events by year or year range | `year`, `endYear` |
+| `get_timeline` | Get timeline of events for a century or all | `century` |
+| `wiki_search` | Search on Elite Dangerous Wiki | `query`, `createIfNotFound` |
+| `create_lore_entry` | Create new .md entry | `title`, `content` |
 
-## Использование
+## Usage
 
-### Примеры запросов
+### Query Examples
 
 ```json
 {
@@ -54,9 +54,9 @@ npm run build
 }
 ```
 
-### Подключение в Claude Desktop
+### Connecting in Claude Desktop
 
-Добавьте в `claude_desktop_config.json`:
+Add to `claude_desktop_config.json`:
 
 ```json
 {
@@ -69,15 +69,15 @@ npm run build
 }
 ```
 
-## Структура проекта
+## Project Structure
 
 ```
 elite-dangerous-lore-mcp/
 ├── src/
-│   ├── index.ts          # Точка входа MCP сервера
-│   ├── tools/search.ts   # Функции поиска
-│   ├── data/loader.ts    # Загрузка и парсинг документации
-│   └── web/wikiSearch.ts # Поиск на вики
-├── dist/                 # Скомпилированный JavaScript
+│   ├── index.ts          # MCP server entry point
+│   ├── tools/search.ts   # Search functions
+│   ├── data/loader.ts    # Documentation loading and parsing
+│   └── web/wikiSearch.ts # Wiki search
+├── dist/                 # Compiled JavaScript
 └── package.json
 ```
